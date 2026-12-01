@@ -76,8 +76,8 @@ Formado em Gestão da TI (UNIP), Técnico em Informática (Senac) e Desenvolvedo
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="175" src="https://streak-stats.demolab.com?user=Jeferson7770&theme=radical&hide_border=false" alt="GitHub Streak" />
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jeferson7770&layout=compact&theme=radical&hide=html,css" alt="Linguagens Principais" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Jeferson7770&show_icons=true&theme=radical&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeferson7770&layout=compact&theme=radical&hide=html,css" alt="Linguagens Principais" />
 </div>
 ---
 
