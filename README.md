@@ -79,7 +79,7 @@ Formado em Gestão da TI (UNIP), Técnico em Informática (Senac) e Desenvolvedo
   <img height="165" src="https://streak-stats.demolab.com?user=Jeferson7770&theme=radical&hide_border=false" alt="GitHub Streak" />
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jeferson7770&layout=compact&theme=radical&hide=html,css,php,ejs" alt="Linguagens Principais" />
 </div>
----
+
 
 ## 🤝 Vamos nos conectar?
 
