@@ -79,7 +79,6 @@ Formado em Gestão da TI (UNIP), Técnico em Informática (Senac) e Desenvolvedo
   <img height="175em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jeferson7770&show_icons=true&theme=radical&count_private=true" alt="Estatísticas do GitHub" />
   <img height="175em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Jeferson7770&layout=compact&theme=radical&hide=html,css" alt="Linguagens Principais" />
 </div>
-
 ---
 
 ## 🤝 Vamos nos conectar?
