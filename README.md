@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Jeferson Moreira!
 
-### 💻 Desenvolvedor Full Stack Jr | Python & React
+### 💻 Desenvolvedor Full Stack | Python & React
 
 Formado em Gestão da TI (UNIP), Técnico em Informática (Senac) e Desenvolvedor Full Stack Python (EBAC). Tenho experiência prática no desenvolvimento de aplicações web de ponta a ponta, desde a modelagem de banco de dados e arquitetura de APIs RESTful até a criação de interfaces modernas, otimização de assets e deploy automatizado.
 
@@ -39,9 +39,10 @@ Formado em Gestão da TI (UNIP), Técnico em Informática (Senac) e Desenvolvedo
 - *Otimização & Tooling:* Pipeline automatizado de compilação e minificação de assets utilizando Gulp.js e SCSS.
 - *Deploy:* Vercel.
 
-### 💼 Projetos Voluntários & Iniciativas Sociais (2025)
+### 💼 Projetos Freelancer em Produção (2025)
 - 🎥 **[Héllen Anjos - Personal Branding](https://hellenanjos.com.br/index.html):** Vitrine digital interativa para apresentação audiovisual. Interface responsiva em HTML5, CSS3, Bootstrap e jQuery com script PHP no back-end para processamento seguro de formulários. Hospedado na Hostinger.
 - 🛡️ **[Elimar Segurança & Facilities](https://elimar-seguranca-e-facilities.vercel.app/):** Plataforma web focada em apresentação de serviços e usabilidade. Manipulação de DOM via JS/jQuery e integração back-end para envio de e-mails transacionais. Hospedado na Vercel.
+
 ---
 
 ## 🛠️ Stacks & Ferramentas
