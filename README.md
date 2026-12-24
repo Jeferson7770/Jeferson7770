@@ -5,7 +5,7 @@
 Formado em Gestão da TI (UNIP), Técnico em Informática (Senac) e Desenvolvedor Full Stack Python (EBAC). Tenho experiência prática no desenvolvimento de aplicações web de ponta a ponta, desde a modelagem de banco de dados e arquitetura de APIs RESTful até a criação de interfaces modernas, otimização de assets e deploy automatizado.
 
 🌐 *Site Pessoal:* [jeferson-moreira.vercel.app](https://jeferson-moreira.vercel.app/)  
-🎯 *Objetivo:* Busco oportunidades como *Desenvolvedor Full Stack Jr / Desenvolvedor Python Jr* em times focados em engenharia de software, qualidade de código e inovação.
+🎯 *Objetivo:* Busco oportunidades como *Desenvolvedor Full Stack / Desenvolvedor Python* em times focados em engenharia de software, qualidade de código e inovação.
 
 ---
 
